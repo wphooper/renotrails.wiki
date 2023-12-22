@@ -12,3 +12,7 @@ I used the following to run the files through tidy.
 ```
 grep -rli '<HTML' * | xargs -i@ tidy -m @
 ```
+To check a file and only print the error messages and warnings:
+```
+tidy -q links.htm > /dev/null
+```
